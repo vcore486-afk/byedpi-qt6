@@ -1,0 +1,5 @@
+/byedpi-gui
+/build
+/.qtcreator
+/.qmake.stash
+/Makefile
