@@ -26,7 +26,10 @@ private:
     Ui::MainWindow *ui;
     QProcess *process;
     QLabel *outputLabel;
+    QLabel *statusLabel;
     void checkProcessState();
     QString getCiadpiPid();
+    void startLogMonitor();
+    QProcess *logProcess = nullptr;
 };
 #endif // MAINWINDOW_H
